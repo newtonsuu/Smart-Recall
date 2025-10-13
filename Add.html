@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SmartRecall - Add Material</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "gradient-start": "#E0F2FE", // Light blue
+            "gradient-end": "#BFDBFE", // Lighter blue
+            "dark-gradient-start": "#1E3A8A", // Dark blue
+            "dark-gradient-end": "#1E40AF", // Darker blue
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gradient-to-br from-blue-400 to-blue-600 dark:from-blue-800 dark:to-blue-900 font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col h-screen justify-between">
+<main class="flex-grow overflow-y-auto">
+<header class="sticky top-0 bg-transparent backdrop-blur-sm z-10">
+<div class="flex items-center p-4">
+<button class="p-2 -ml-2">
+<svg class="text-gray-900 dark:text-white" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+</svg>
+</button>
+<h1 class="text-lg font-bold text-gray-900 dark:text-white flex-1 text-center pr-8">Add Material</h1>
+</div>
+</header>
+<div class="p-4 space-y-6">
+<div>
+<h2 class="text-base font-semibold text-gray-900 dark:text-white mb-2">1. Select Content Type</h2>
+<div class="grid grid-cols-3 gap-2">
+<label class="w-full py-2.5 text-sm font-semibold text-center rounded-lg shadow-sm cursor-pointer has-[:checked]:bg-primary has-[:checked]:text-white bg-white/70 dark:bg-gray-800/70 dark:has-[:checked]:bg-primary backdrop-blur-sm">
+<input checked="" class="sr-only" type="checkbox"/>
+Flashcards
+</label>
+<label class="w-full py-2.5 text-sm font-semibold text-center rounded-lg shadow-sm cursor-pointer has-[:checked]:bg-primary has-[:checked]:text-white bg-white/70 dark:bg-gray-800/70 dark:has-[:checked]:bg-primary backdrop-blur-sm">
+<input class="sr-only" type="checkbox"/>
+Quiz
+</label>
+<label class="w-full py-2.5 text-sm font-semibold text-center rounded-lg shadow-sm cursor-pointer has-[:checked]:bg-primary has-[:checked]:text-white bg-white/70 dark:bg-gray-800/70 dark:has-[:checked]:bg-primary backdrop-blur-sm">
+<input class="sr-only" type="checkbox"/>
+Summary
+</label>
+</div>
+</div>
+<div>
+<h2 class="text-base font-semibold text-gray-900 dark:text-white mb-3">2. Choose your material</h2>
+<div class="grid grid-cols-1 gap-4">
+<button class="flex items-center justify-start gap-4 p-4 bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl shadow-sm hover:bg-white dark:hover:bg-gray-700 transition-colors w-full text-left">
+<div class="flex items-center justify-center rounded-lg bg-red-100 dark:bg-red-900/50 text-red-600 dark:text-red-400 shrink-0 size-12">
+<svg class="lucide lucide-file-text" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+<polyline points="14 2 14 8 20 8"></polyline>
+<line x1="16" x2="8" y1="13" y2="13"></line>
+<line x1="16" x2="8" y1="17" y2="17"></line>
+<line x1="10" x2="8" y1="9" y2="9"></line>
+</svg>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Upload PDF</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Select a PDF file from your device</p>
+</div>
+<svg class="text-gray-400 dark:text-gray-500" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg>
+</button>
+<button class="flex items-center justify-start gap-4 p-4 bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl shadow-sm hover:bg-white dark:hover:bg-gray-700 transition-colors w-full text-left">
+<div class="flex items-center justify-center rounded-lg bg-orange-100 dark:bg-orange-900/50 text-orange-600 dark:text-orange-400 shrink-0 size-12">
+<svg class="lucide lucide-file-bar-chart-2" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M8 18v-2"></path>
+<path d="M12 18v-4"></path>
+<path d="M16 18v-6"></path>
+</svg>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Upload PPT</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Select a PPT file from your device</p>
+</div>
+<svg class="text-gray-400 dark:text-gray-500" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg>
+</button>
+<button class="flex items-center justify-start gap-4 p-4 bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl shadow-sm hover:bg-white dark:hover:bg-gray-700 transition-colors w-full text-left">
+<div class="flex items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 shrink-0 size-12">
+<svg class="lucide lucide-file-type" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+<polyline points="14 2 14 8 20 8"></polyline>
+<path d="M9 13v-1h6v1"></path>
+<path d="M12 12v6"></path>
+<path d="M11 18h2"></path>
+</svg>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Upload Word</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Select a DOCX file from your device</p>
+</div>
+<svg class="text-gray-400 dark:text-gray-500" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg>
+</button>
+<button class="flex items-center justify-start gap-4 p-4 bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl shadow-sm hover:bg-white dark:hover:bg-gray-700 transition-colors w-full text-left">
+<div class="flex items-center justify-center rounded-lg bg-green-100 dark:bg-green-900/50 text-green-600 dark:text-green-400 shrink-0 size-12">
+<svg class="lucide lucide-file-pen-line" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="m18 5-3-3H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-3-3Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M9.5 13.5c.73.73 1.28 1.68 1.5 2.5"></path><path d="M14.5 18.5c-.73-.73-1.28-1.68-1.5-2.5"></path><path d="M8 22h8"></path><path d="M15 11h-1a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2h-1"></path></svg>
+</div>
+<div class="flex-grow">
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Paste text or link</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Enter text or a URL manually</p>
+</div>
+<svg class="text-gray-400 dark:text-gray-500" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm border-t border-gray-200/80 dark:border-gray-700/80 shadow-t-lg mt-auto">
+<div class="p-4"><button class="w-full bg-primary text-white font-bold py-3 rounded-xl shadow-lg hover:bg-primary/90 transition-colors disabled:opacity-50" disabled="">Generate</button></div>
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4 py-1" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path>
+</svg>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4 py-1" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h64a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z"></path>
+</svg>
+<span class="text-xs font-medium">Materials</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary w-1/4 py-1 rounded-full bg-primary/10 dark:bg-primary/20" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+<span class="text-xs font-medium">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 dark:text-gray-400 w-1/4 py-1" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+<div class="h-5 bg-transparent"></div>
+</footer>
+</div>
+
+</body></html>

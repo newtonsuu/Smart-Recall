@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SmartRecall - Study Materials</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "primary-light": "#e8f3fe",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-primary dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 bg-primary/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex items-center justify-between p-4">
+<div class="w-10"></div>
+<h1 class="text-lg font-bold text-white dark:text-white text-center flex-1">Study Materials</h1>
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-white hover:bg-white/20">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<div class="px-4">
+<div class="flex border-b border-white/20 dark:border-slate-700">
+<a class="flex-1 py-3 text-center text-sm font-bold text-white border-b-2 border-white" href="#">Flashcards</a>
+<a class="flex-1 py-3 text-center text-sm font-medium text-white/70 dark:text-slate-400 border-b-2 border-transparent hover:text-white hover:border-white/30 transition-colors" href="#">Quizzes</a>
+<a class="flex-1 py-3 text-center text-sm font-medium text-white/70 dark:text-slate-400 border-b-2 border-transparent hover:text-white hover:border-white/30 transition-colors" href="#">Summaries</a>
+</div>
+</div>
+</header>
+<main class="flex-grow p-4 space-y-4">
+<div class="bg-white dark:bg-slate-800/50 rounded-xl shadow-lg shadow-black/10 p-4 flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="flex-grow">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">Last accessed: 2 days ago</p>
+<h2 class="text-base font-bold text-slate-800 dark:text-white">Japanese Vocabulary</h2>
+<div class="flex items-center text-xs text-slate-500 dark:text-slate-400 mt-1 space-x-2">
+<span>Score: <span class="font-semibold text-slate-700 dark:text-slate-300">85%</span></span>
+<span class="text-slate-300 dark:text-slate-600">|</span>
+<span>Next review: <span class="font-semibold text-green-600 dark:text-green-400">Tomorrow</span></span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYGNAEpdYDIUmF9Ck99BRo_FlL6leTzEJWzzDVbUWKbrOcgtLJuCA7mugN3MV-Oys2pTO-cqUNuiKY-KSsXsLiBwdaStkCcEUiA5IBULf0KkjXkiVYFjoCLoo2n_b5Q98UD_DeQYGqyg7ECJgEHGITLxoMiOvJ-x-C0H9SS-BySrnp8a2UNTo2hD7Z2xIkuwNK1bcCs9E--HchkAAl69M9jMd--DGqEwKhx_md43RSa9hguwZ6PwqreJm2eDvLLb_SE1lk3hs_D8KY");'></div>
+</div>
+<div class="flex items-center justify-end gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-primary/10 text-primary hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-base">edit</span>
+                        Edit
+                    </button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-600">
+<span class="material-symbols-outlined text-base">delete</span>
+                        Delete
+                    </button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800/50 rounded-xl shadow-lg shadow-black/10 p-4 flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="flex-grow">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">Last accessed: 1 week ago</p>
+<h2 class="text-base font-bold text-slate-800 dark:text-white">World Capitals</h2>
+<div class="flex items-center text-xs text-slate-500 dark:text-slate-400 mt-1 space-x-2">
+<span>Score: <span class="font-semibold text-slate-700 dark:text-slate-300">70%</span></span>
+<span class="text-slate-300 dark:text-slate-600">|</span>
+<span>Next review: <span class="font-semibold text-amber-600 dark:text-amber-400">in 3 days</span></span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-r5QlZacIT85rp6YN7M5h-Tp9D2EN8yMFzc7F4FdW0KOjBgIITBK22zmB8isse9M5UNLMGVFnOnvjGbprr2t3SjeTAx_lqZJ0qd70ZSiDC5OinjTU78FcruBWftzzSU-TsN7wU_TsvcxLOSHblW5e1jj5eSOn9CZQZPUbwVPmwLxrPYdcpOCFyUgYhF_UubGKZza0ISQzpl4sCxFSGSNICZ2icHn3PSmMW9b55WS4gV1KCaQjLCA00pnYxilVVQvDzIJXRXg7Dfur");'></div>
+</div>
+<div class="flex items-center justify-end gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-primary/10 text-primary hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-base">edit</span>
+                        Edit
+                    </button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-600">
+<span class="material-symbols-outlined text-base">delete</span>
+                        Delete
+                    </button>
+</div>
+</div>
+<div class="bg-sky-50 dark:bg-slate-800/50 rounded-xl shadow-lg shadow-black/10 p-4 flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="flex-grow">
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-1">Last accessed: 3 weeks ago</p>
+<h2 class="text-base font-bold text-slate-800 dark:text-white">Periodic Table</h2>
+<div class="flex items-center text-xs text-slate-500 dark:text-slate-400 mt-1 space-x-2">
+<span>Score: <span class="font-semibold text-slate-700 dark:text-slate-300">60%</span></span>
+<span class="text-slate-300 dark:text-slate-600">|</span>
+<span>Next review: <span class="font-semibold text-red-600 dark:text-red-400">in 1 week</span></span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCoplyDDCfAhEcluLiAngTHRgoFoLTxf8TJ21Rk9Qygu1qZ4i4UdDb-ZGICEXBOWTZ3Kglvyyx-MdB32om6mLjRbI4UEAoGoFhtp5JS8H3roAhP8Nq3RGrQOqKypcJX3Cum9xbiBX5_sNP5lXETsjQj1z7U6lGYu9y5pWe7fWhKf6m6tGM69xBA91YcTLjFEGSqeApYNFxus8Wj8Hw7LXSwxok4Y_2KcJ005uue6O7t0cwxvlM7uuJ56LLEOZxM87OTEDSC_qg7WEG-");'></div>
+</div>
+<div class="flex items-center justify-end gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-primary/10 text-primary hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined text-base">edit</span>
+                        Edit
+                    </button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-600">
+<span class="material-symbols-outlined text-base">delete</span>
+                        Delete
+                    </button>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-slate-200 dark:border-slate-800 rounded-t-2xl">
+<nav class="flex justify-around py-2">
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-1/4" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary w-1/4" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">import_contacts</span>
+<span class="text-xs font-bold">Materials</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-1/4" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-xs font-medium">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 w-1/4" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

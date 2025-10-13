@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SmartRecall Login</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#39E079",
+            "background-light": "#f6f8f7",
+            "background-dark": "#122017"
+          },
+          fontFamily: {
+            display: "Inter"
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-gradient-to-br from-blue-400 to-blue-600 dark:from-blue-800 dark:to-blue-900">
+<div class="flex flex-col min-h-screen">
+<div class="flex-grow flex flex-col items-center justify-center p-6">
+<div class="w-full max-w-sm">
+<div class="text-center mb-10">
+<h1 class="text-4xl font-bold text-white mb-2">SmartRecall</h1>
+<p class="text-lg text-blue-100 dark:text-blue-200">Welcome back!</p>
+</div>
+<form class="space-y-6" id="loginForm">
+<div>
+<label class="sr-only" for="email">Email</label>
+<input class="w-full py-3 px-4 rounded-lg bg-white/20 dark:bg-white/10 text-white placeholder-blue-200 dark:placeholder-blue-300 border border-white/30 focus:ring-2 focus:ring-white/50 focus:outline-none" id="email" name="email" placeholder="Email Address" type="email"/>
+</div>
+<div>
+<label class="sr-only" for="password">Password</label>
+<input class="w-full py-3 px-4 rounded-lg bg-white/20 dark:bg-white/10 text-white placeholder-blue-200 dark:placeholder-blue-300 border border-white/30 focus:ring-2 focus:ring-white/50 focus:outline-none" id="password" name="password" placeholder="Password" type="password"/>
+</div>
+<div>
+<button class="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-lg bg-white text-blue-600 font-semibold transition-transform transform hover:scale-105 shadow-lg" type="submit">
+              Login
+            </button>
+</div>
+</form>
+<script>
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value.trim();
+    // Example account
+    if(email === 'test@example.com' && password === 'password123') {
+        window.location.href = 'Home.html';
+    } else {
+        alert('Invalid email or password.');
+    }
+});
+</script>
+<div class="mt-8 text-center">
+<p class="text-sm text-blue-100 dark:text-blue-200">or continue with</p>
+</div>
+<div class="mt-4 flex justify-center space-x-4">
+<button class="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-lg bg-white/20 dark:bg-white/10 text-white font-semibold transition-transform transform hover:scale-105 backdrop-blur-sm border border-white/20">
+<svg class="w-5 h-5" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20s20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z" fill="#FFC107"></path>
+<path d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C16.318 4 9.656 8.337 6.306 14.691z" fill="#FF3D00"></path>
+<path d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.91 11.91 0 0 1 24 36c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20z" fill="#4CAF50"></path>
+<path d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C43.021 36.697 44 34 44 24c0-1.341-.138-2.65-.389-3.917z" fill="#1976D2"></path>
+</svg>
+            Google
+          </button>
+<button class="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-lg bg-white/20 dark:bg-white/10 text-white font-semibold transition-transform transform hover:scale-105 backdrop-blur-sm border border-white/20">
+<svg class="w-5 h-5 text-white" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44,24c0-11.045-8.955-20-20-20S4,12.955,4,24c0,9.948,7.265,18.171,16.75,19.796V29.89H16.5v-5.89h4.25v-4.44c0-4.204,2.508-6.524,6.347-6.524c1.821,0,3.653,0.325,3.653,0.325v5.068h-2.653c-2.086,0-2.76,1.246-2.76,2.653v3.118h5.688l-0.916,5.89h-4.772v13.906C36.735,42.171,44,33.948,44,24z" fill="currentColor"></path>
+</svg>
+            Facebook
+          </button>
+</div>
+</div>
+</div>
+<footer class="p-4 text-center">
+<p class="text-sm text-blue-100 dark:text-blue-200">
+        Don't have an account? <a class="font-semibold text-white hover:underline" href="#">Sign up</a>
+</p>
+</footer>
+</div>
+
+</body></html>
